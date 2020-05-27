@@ -82,6 +82,24 @@ Examples, given a time of 3 days, 2 hours, 15 minutes, and 5 seconds:
 
 ***
 
+#### Round Up
+
+Rounds time units up, rather than down.
+
+Examples:
+
+```
+Format:   %h:%m
+Time:     5 hours, 43 minutes, 10 seconds
+Output:   05:44
+
+Format   %m:%s
+Time:    0 minutes, 0 seconds
+Result:  00:01
+```
+
+***
+
 #### Hide Zero Units
 
 Hide time units which have a value of 0.  Useful for more verbose time formats.
