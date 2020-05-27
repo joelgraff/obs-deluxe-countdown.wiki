@@ -19,7 +19,7 @@ Be sure to check the OBS scripting wiki for details on the currently supported v
 
 ***
 
-## Installing
+## Install
 
 Clone or download an archive of the latest release and extract into a folder of your choosing.  There is a scripts-specific folder for OBS installations which is platform dependent, but it is not required for loading scripts.
 
@@ -40,7 +40,7 @@ Scene sources should look as follows:
 
 [[https://github.com/joelgraff/obs-deluxe-countdown/blob/master/images/obs_countdown_sources.png]]
 
-## Configuring
+## Configure
 
 To configure the script, select it in the Loaded Scripts window at left.  The configuration options will appear as follows:
 
