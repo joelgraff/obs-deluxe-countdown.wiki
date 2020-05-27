@@ -38,7 +38,7 @@ Navigate to the folder where deluxe_countdown.py is located and open the script 
 
 Scene sources should look as follows:
 
-![](images/obs_countdown_sources.png)
+[[https://github.com/joelgraff/obs-deluxe-countdown/blob/master/images/obs_countdown_sources.png]]
 
 ## Configuring
 
