@@ -111,13 +111,13 @@ Timer counts down the specified time from the moment the time is entered or the 
 
 #### Date/Time
 
-Timer counts down to the target date / time from the current date / time. Reseting the timer has noe effect.
+Timer counts down to the target date / time from the current date / time. Reseting the timer has no effect.
 
-The date may be spcified in MM/DD/YYYY format or the literal "TODAY" to ensure the current day's date is used. The time box indicates the target time in 12-hour or 24-hour format. 12-hour format must use "am" or "pm".
-
+The date may be specified in MM/DD/YYYY format or the literal "TODAY" to ensure the current day's date is used. The time box indicates the target time in 12-hour or 24-hour format. 12-hour format must use "am" or "pm".
+```
  - 3:15:00 am  3:15 in the morning
- - 15:35       3:45 in the afternoon
-
+ - 15:45       3:45 in the afternoon
+```
 ***
 
 #### End Text
@@ -126,6 +126,8 @@ The text which replaces the timer when the countdown terminates or invalid value
 Text Source
 
 The text source which will be updated by the script. If you named a text source "countdown" (as in the tutorial above), it will appear in the dropdown list.
-Reset Button
+
+
+#### Reset Button
 
 Click to reset the timer (duration timer only).
