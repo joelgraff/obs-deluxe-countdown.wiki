@@ -29,6 +29,17 @@ From the Scripts dialog, click the "+" button at the bottom of the "Loaded Scrip
 
 Navigate to the folder where deluxe_countdown.py is located and open the script file.  The script name will show up in the Loaded Scripts list at left.
 
+## Create Sources
+
+- Open OBS and in an empty scene, create a new source by clicking on the "+" icon at the bottom of the sources window:
+- Add a "Screen Capture" source and click OK twice (you can turn the source off by clicking the eye icon).
+- Add a Text source and name it "countdown".
+
+
+Scene sources should look as follows:
+
+![](images/obs_countdown_sources.png)
+
 ## Configuring
 
 To configure the script, select it in the Loaded Scripts window at left.  The configuration options will appear as follows:
