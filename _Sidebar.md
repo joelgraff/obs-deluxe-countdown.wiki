@@ -2,4 +2,4 @@
 ### [Python Prerequisites](deluxe-countdown-home#python-prerequisites)
 ### [Install](deluxe-countdown-home#install)
 ### [Create Sources](deluxe-countdown-home#create-sources)
-#### [Create Sources](deluxe-countdown-home#clock-type)
+####  [Clock Type](deluxe-countdown-home#clock-type)
