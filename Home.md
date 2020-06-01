@@ -2,11 +2,13 @@
 
 ## Python Prerequisites
 
-Python must be installed on your system for OBS to work.  If it isn't you'll get a message telling you the python script you've selected is "not available".  Be sure to install Python from [https://www.python.org] if it isn't already installed.
+Python must be installed on your system for the script to work.
+
+If it isn't, you'll get a message telling you the python script you've selected is "not available".  Be sure to install Python from [https://www.python.org] if it isn't already installed.
 
 After installing Python, click on the "Python Settings" tab in the OBS Scripts dialog and browse to the location of the Python install. The location varies by platform. For example, on Windows, it's often in the user's director under AppData\Local\Programs\Python36.
 
-Once the proper location is selected, you may need to restart OBS for the change to take effect. The properties panel, however, should now populate for the script.
+Once the proper location is selected, you may need to restart OBS for the change to take effect.
 
 ***
 
