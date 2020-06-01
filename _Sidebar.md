@@ -2,6 +2,7 @@
 ### [Python Prerequisites](home#python-prerequisites)
 ### [Install](home#install)
 ### [Create Sources](home#create-sources)
+### [Configure]{home#configure)
 * [Clock Type](home#clock-type)
 * [Format](home#clock-type)
 * [Hide Zero Units](home#hide-zero-units)
