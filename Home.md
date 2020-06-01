@@ -13,7 +13,9 @@ Once the proper location is selected, you may need to restart OBS for the change
 ***
 
 ### Windows Users:
-OBS on Windows requires a specific version of Python to run Python scripts.  At present, this is Python v3.6.  The last available compiled release may be found here:
+OBS on Windows requires a specific version of Python to run Python scripts.  At present, this is Python v3.6.  
+
+The last available compiled release may be found here:
 [https://www.python.org/downloads/release/python-368/](https://www.python.org/downloads/release/python-368/)
 
 Be sure to check the OBS scripting wiki for details on the currently supported version of Python here:
