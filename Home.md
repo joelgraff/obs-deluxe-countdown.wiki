@@ -88,7 +88,6 @@ Examples, given a time of 3 days, 2 hours, 15 minutes, and 5 seconds:
 <td>3 days, 2 hours, 15 minutes, 05 seconds</td>
 </tr>
 </table>
-
 ***
 
 #### Round Up
@@ -121,7 +120,7 @@ Time: `12:03:00`
 
 Result: `12 hours, 3 minutes`
 
-_Note: Use the hypen '-' in the format string to hide leading zeros in single-digit time units._
+_Note: Use the hypen '-' (UNIX / Mac) or hash '#' (Windows) in the format string to hide leading zeros in single-digit time units._
 
 ***
 
