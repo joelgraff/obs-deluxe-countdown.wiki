@@ -4,7 +4,7 @@
 ### [Create Sources](home#create-sources)
 ### [Configure](home#configure)
 * [Clock Type](home#clock-type)
-* [Format](home#clock-type)
+* [Format](home#format)
 * [Hide Zero Units](home#hide-zero-units)
 * [Round Up](home#round-up)
 * [Duration](home#duration)
